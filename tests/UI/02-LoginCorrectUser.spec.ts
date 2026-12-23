@@ -1,7 +1,7 @@
 import { test, expect } from "@playwright/test";
 import { links, credentials } from "../utils/loginCredentials";
 
-test("Login User", async ({ page }) => {
+test("Login Correct User", async ({ page }) => {
   const user = credentials.validCredentials;
 
   // Navigate to home page
