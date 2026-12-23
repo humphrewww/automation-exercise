@@ -3,6 +3,7 @@ export const links = {
   signupPage: "https://automationexercise.com/signup",
   homePage: "https://automationexercise.com/",
   accountCreated: "https://automationexercise.com/account_created",
+  deletedAccount: "https://automationexercise.com/delete_account",
 };
 
 export const credentials = {
