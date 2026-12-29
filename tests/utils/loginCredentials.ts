@@ -12,6 +12,7 @@ export const links = {
   checkout: "https://automationexercise.com/checkout",
   payment: "https://automationexercise.com/payment",
   paymentDone: "https://automationexercise.com/payment_done/",
+  brandProducts: "https://automationexercise.com/brand_products/",
 };
 
 export const credentials = {

@@ -1,4 +1,4 @@
-import { test, expect } from "@playwright/test";
+import { test, expect } from "../fixtures/baseTest";
 import { links } from "../utils/loginCredentials";
 
 test("All Products and Product Details", async ({ page }) => {
