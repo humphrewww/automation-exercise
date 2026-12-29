@@ -1,5 +1,5 @@
 import { test, expect } from "@playwright/test";
-import { links, credentials } from "../utils/loginCredentials";
+import { links } from "../utils/loginCredentials";
 
 test("Remove Products From Cart", async ({ page }) => {
   // Navigate to home page
