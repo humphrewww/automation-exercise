@@ -8,6 +8,7 @@ export const links = {
   testCases: "https://automationexercise.com/test_cases",
   products: "https://automationexercise.com/products",
   productDetails: "https://automationexercise.com/product_details/",
+  cart: "https://automationexercise.com/view_cart",
 };
 
 export const credentials = {
