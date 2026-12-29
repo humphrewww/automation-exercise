@@ -9,6 +9,9 @@ export const links = {
   products: "https://automationexercise.com/products",
   productDetails: "https://automationexercise.com/product_details/",
   cart: "https://automationexercise.com/view_cart",
+  checkout: "https://automationexercise.com/checkout",
+  payment: "https://automationexercise.com/payment",
+  paymentDone: "https://automationexercise.com/payment_done/",
 };
 
 export const credentials = {
@@ -21,13 +24,17 @@ export const credentials = {
     company: "Sample Company",
     address1: "Sample Address 1",
     address2: "Sample Address 2",
-    country: "Philippines",
+    country: "United States",
     state: "Sample State",
     city: "Sample City",
     zipCode: "1234",
     mobileNumber: "1234567890",
     subject: "Test",
     message: "This is a test only.",
+    cardNumber: "123456789",
+    cvcNumber: "123",
+    monthExpiration: "01",
+    yearExpiration: "2030",
   },
   invalidCredentials: {
     name: "Invalid User",
