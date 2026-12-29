@@ -4,6 +4,7 @@ export const links = {
   homePage: "https://automationexercise.com/",
   accountCreated: "https://automationexercise.com/account_created",
   deletedAccount: "https://automationexercise.com/delete_account",
+  contactUs: "https://automationexercise.com/contact_us",
 };
 
 export const credentials = {
@@ -21,6 +22,8 @@ export const credentials = {
     city: "Sample City",
     zipCode: "1234",
     mobileNumber: "1234567890",
+    subject: "Test",
+    message: "This is a test only.",
   },
   invalidCredentials: {
     name: "Invalid User",
