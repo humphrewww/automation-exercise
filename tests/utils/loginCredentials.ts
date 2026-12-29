@@ -5,6 +5,9 @@ export const links = {
   accountCreated: "https://automationexercise.com/account_created",
   deletedAccount: "https://automationexercise.com/delete_account",
   contactUs: "https://automationexercise.com/contact_us",
+  testCases: "https://automationexercise.com/test_cases",
+  products: "https://automationexercise.com/products",
+  productDetails: "https://automationexercise.com/product_details/",
 };
 
 export const credentials = {
