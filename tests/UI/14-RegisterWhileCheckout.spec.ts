@@ -2,7 +2,7 @@ import { test, expect } from "@playwright/test";
 import { links, credentials } from "../utils/loginCredentials";
 
 test("Register while Checkout", async ({ page }) => {
-  const user = credentials.validCredentials;
+  const user = credentials.registerWhileCheckoutCredentials;
 
   // Navigate to home page
   await page.goto(links.homePage);
